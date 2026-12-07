@@ -1,5 +1,5 @@
 # 🔍 IONIX_TEST
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/ionix-test.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/ionix-test.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/ionix-test`.
 
 This service has signup and login with JWT, also you can get the comsuption by periods
 
